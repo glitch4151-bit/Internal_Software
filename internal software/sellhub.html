@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal Software | Download</title>
+    <style>
+        body { background-color: #0b0b0b; color: white; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        
+        .dl-container { 
+            background: #111; 
+            padding: 50px; 
+            border-radius: 20px; 
+            border: 1px solid #ff4655; 
+            text-align: center; 
+            box-shadow: 0 0 30px rgba(255, 70, 85, 0.2);
+            max-width: 500px;
+            width: 90%;
+        }
+
+        h2 { color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        p { color: #888; font-size: 14px; margin-bottom: 30px; }
+
+        /* Gelişmiş İndirme Butonu */
+        .download-btn { 
+            background: linear-gradient(45deg, #ff4655, #ff1a2d); 
+            color: white; 
+            padding: 20px 40px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            border-radius: 8px; 
+            font-size: 18px;
+            display: inline-block; 
+            transition: 0.4s;
+            box-shadow: 0 4px 15px rgba(255, 70, 85, 0.3);
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+        
+        .download-btn:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 6px 25px rgba(255, 70, 85, 0.5);
+            background: linear-gradient(45deg, #ff1a2d, #ff4655);
+        }
+
+        /* Kurulum Bilgisi */
+        .setup-info {
+            text-align: left;
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 30px;
+            font-size: 13px;
+            border-left: 4px solid #ff4655;
+        }
+        
+        .setup-info ul { padding-left: 20px; margin: 5px 0; color: #ccc; }
+        .setup-info li { margin-bottom: 5px; }
+
+        .back-link { margin-top: 25px; display: block; color: #555; text-decoration: none; transition: 0.3s; }
+        .back-link:hover { color: #ff4655; }
+        
+        .file-status {
+            font-size: 12px;
+            color: #00ffcc;
+            margin-top: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dl-container">
+        <div style="font-size: 50px; margin-bottom: 20px;">📦</div>
+        <h2>YAZILIMINIZ HAZIR</h2>
+        <p>Satın alma işleminiz başarıyla doğrulandı.</p>
+        
+        <a href="internal_software.zip" download class="download-btn">
+            DOWNLOAD SOFTWARE v1.4 (.ZIP)
+        </a>
+        
+        <span class="file-status">● Sunucu Durumu: Aktif / Güvenli</span>
+
+        <div class="setup-info">
+            <strong>⚠️ Kurulum Notları:</strong>
+            <ul>
+                <li>ZIP dosyasını klasöre çıkartın.</li>
+                <li>Antivirüs ve Real-time korumayı devre dışı bırakın.</li>
+                <li>"Internal.exe" dosyasını yönetici olarak çalıştırın.</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-link">← Tanıtım Sayfasına Dön</a>
+    </div>
+
+</body>
+</html>

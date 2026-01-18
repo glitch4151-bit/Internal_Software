@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal Software | Premium Showcase</title>
+    <style>
+        body { background-color: #0b0b0b; color: #fff; font-family: 'Segoe UI', sans-serif; display: flex; flex-direction: column; align-items: center; padding: 20px; margin: 0; }
+        .container { max-width: 1000px; width: 100%; text-align: center; }
+        h1 { color: #ff4655; font-size: 35px; text-transform: uppercase; margin-top: 30px; letter-spacing: 2px; }
+        .description { color: #888; line-height: 1.6; margin: 20px auto; max-width: 800px; }
+
+        /* Hile Menüsü Paneli */
+        .menu-box { background: #161616; padding: 20px; border-radius: 15px; border: 1px solid #ff4655; margin-bottom: 40px; }
+        .menu-img-large { width: 100%; height: auto; border-radius: 10px; display: block; }
+
+        /* Dikey Videolar İçin Izgara (1'den 5'e kadar) */
+        .portrait-gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+            gap: 15px; 
+            margin-bottom: 20px;
+        }
+        
+        .card { background: #161616; padding: 10px; border-radius: 12px; border: 1px solid #222; }
+        .v-portrait { width: 100%; height: 320px; object-fit: cover; border-radius: 8px; }
+
+        /* Yatay Video Bölümü (Video 6) */
+        .horizontal-card { 
+            background: #161616; padding: 15px; border-radius: 12px; border: 1px solid #ff4655; 
+            margin-top: 20px; width: 100%; box-sizing: border-box;
+        }
+        .v-landscape { width: 100%; height: auto; max-height: 500px; border-radius: 8px; display: block; }
+
+        .label { margin-top: 10px; font-weight: bold; color: #ff4655; font-size: 14px; text-transform: uppercase; }
+
+        /* Butonlar */
+        .btn-group { margin: 50px 0; display: flex; gap: 15px; justify-content: center; }
+        .btn { padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; font-size: 14px; }
+        .yt { background: #ff0000; color: #fff; }
+        .sh { background: #00ffcc; color: #000; }
+        .btn:hover { transform: scale(1.05); opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>INTERNAL SOFTWARE v1.4</h1>
+    <p class="description">
+        Gelişmiş bypass teknolojisi ve kullanıcı dostu arayüzü ile oyun deneyiminizi bir üst seviyeye taşıyın. 
+        Aşağıda hile menüsünü ve detaylı operasyon videolarını bulabilirsiniz.
+    </p>
+
+    <div class="menu-box">
+        <div class="label" style="margin-bottom: 10px;">SOFTWARE MENU INTERFACE</div>
+        <img src="videolar/hile_menü.png" class="menu-img-large">
+    </div>
+
+    <div class="portrait-gallery">
+        <div class="card"><video src="videolar/video1.mp4" controls class="v-portrait"></video><div class="label">Feature 1</div></div>
+        <div class="card"><video src="videolar/video2.mp4" controls class="v-portrait"></video><div class="label">Feature 2</div></div>
+        <div class="card"><video src="videolar/video3.mp4" controls class="v-portrait"></video><div class="label">Feature 3</div></div>
+        <div class="card"><video src="videolar/video4.mp4" controls class="v-portrait"></video><div class="label">Feature 4</div></div>
+        <div class="card"><video src="videolar/video5.mp4" controls class="v-portrait"></video><div class="label">Feature 5</div></div>
+    </div>
+
+    <div class="horizontal-card">
+        <div class="label" style="margin-bottom: 10px;">DETAYLI OYNANIŞ VE TANITIM (YATAY)</div>
+        <video src="videolar/video6.mp4" controls class="v-landscape"></video>
+    </div>
+
+    <div class="btn-group">
+        <a href="https://www.youtube.com/channel/UCZRd5kWDtVLZAQnQyv542ng" target="_blank" class="btn yt">YOUTUBE KANALI</a>
+        <a href="sellhub.html" class="btn sh">SATIN AL / İNDİR</a>
+    </div>
+</div>
+
+</body>
+</html>
